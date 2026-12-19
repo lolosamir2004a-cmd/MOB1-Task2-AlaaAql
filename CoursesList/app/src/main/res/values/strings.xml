@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Courses List</string>
+
+    <string name="course_architecture">Architecture</string>
+    <string name="course_automotive">Automotive</string>
+    <string name="course_biology">Biology</string>
+    <string name="course_crafts">Crafts</string>
+    <string name="course_business">Business</string>
+    <string name="course_culinary">Culinary</string>
+    <string name="course_design">Design</string>
+    <string name="course_ecology">Ecology</string>
+    <string name="course_engineering">Engineering</string>
+    <string name="course_fashion">Fashion</string>
+    <string name="course_finance">Finance</string>
+    <string name="course_film">Film</string>
+    <string name="course_gaming">Gaming</string>
+    <string name="course_geology">Geology</string>
+</resources>
